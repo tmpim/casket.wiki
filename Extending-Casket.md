@@ -6,14 +6,14 @@ Some plug into Casket core, while others plug into a specific server type. Some 
 
 There are different kinds of plugins you can write:
 
-- **[Server Types](/Writing-a-Plugin:-Server-Type)** - A kind of server that Casket can run (HTTP and DNS for example)
-- **[Directives](/Writing-a-Plugin:-Directives)** - A directive for the Casketfile
-- **[HTTP Middleware](/Writing-a-Plugin:-HTTP-Middleware)** - A function that handles HTTP requests, usually invoked by a Casketfile directive
-- **[Casketfile Loader](/Writing-a-Plugin:-Casketfile-Loader)** - Customize how the Casketfile is loaded
-- **[DNS Provider](/Writing-a-Plugin:-DNS-Provider)** - Make ACME's DNS challenge compatible with your DNS provider
+- **[Server Types](Writing-a-Plugin:-Server-Type)** - A kind of server that Casket can run (HTTP and DNS for example)
+- **[Directives](Writing-a-Plugin:-Directives)** - A directive for the Casketfile
+- **[HTTP Middleware](Writing-a-Plugin:-HTTP-Middleware)** - A function that handles HTTP requests, usually invoked by a Casketfile directive
+- **[Casketfile Loader](Writing-a-Plugin:-Casketfile-Loader)** - Customize how the Casketfile is loaded
+- **[DNS Provider](Writing-a-Plugin:-DNS-Provider)** - Make ACME's DNS challenge compatible with your DNS provider
 - **Listener Middleware** - Wrap a net.Listener with your own Listener to do something at the transport or protocol layer
 - **Event Hook** - Execute a function when the Casket process emits certain events
-- **[Cluster Support](/Writing-a-Plugin:-Cluster-Support)** - Storage backends that enable sharing resources behind load balancers or in a cluster
+- **[Cluster Support](Writing-a-Plugin:-Cluster-Support)** - Storage backends that enable sharing resources behind load balancers or in a cluster
 
 The links above will show you how to write those kinds of plugins, but always refer to the [godoc](https://godoc.org/github.com/tmpim/casket) and the [code base itself](https://sourcegraph.com/github.com/tmpim/casket) when you have questions!
 
